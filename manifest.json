@@ -1,1 +1,21 @@
-{"name":"블로그 발행 도우미","short_name":"블로그","start_url":"./","display":"standalone","background_color":"#f4f6f4","theme_color":"#0a8f47","icons":[{"src":"imgs/01.jpg","sizes":"512x512","type":"image/jpeg"}]}
+{
+  "name": "블로그 발행 도우미",
+  "short_name": "블로그 도우미",
+  "description": "블로그 원고·사진·붙이는 순서를 한 화면에 — 매일 발행용 도우미",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "any",
+  "lang": "ko",
+  "dir": "ltr",
+  "background_color": "#f4f6f4",
+  "theme_color": "#0a8f47",
+  "categories": ["productivity", "business"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

@@ -2,6 +2,10 @@
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>블로그 발행 도우미</title>
 <link rel="manifest" href="manifest.json">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="블로그 도우미">
+<meta name="mobile-web-app-capable" content="yes">
 <meta name="theme-color" content="#0a8f47">
 <style>
 :root{--bg:#f4f6f4;--card:#fff;--ink:#17201a;--sub:#5d6b61;--line:#d9e0da;--go:#0a8f47;--goink:#fff;--photo:#fff3d6;--pline:#e0a100;--warn:#a33a12}
@@ -259,5 +263,6 @@ document.addEventListener('click',e=>{
   else if(a==='copy')copy(steps(parse(S.raw),S.mode)[S.step].text);
 });
 render();
-openDB().then(x=>{db=x;if(!db)return;if(!needClearPhotos)return loadPhotos();if(!sigKnown)return hasStoredPhotos().then(k=>k?loadPhotos():(clearPhotos().then(resetP)));return clearPhotos().then(resetP)}).then(()=>{render();if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{})});
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+openDB().then(x=>{db=x;if(!db)return;if(!needClearPhotos)return loadPhotos();if(!sigKnown)return hasStoredPhotos().then(k=>k?loadPhotos():(clearPhotos().then(resetP)));return clearPhotos().then(resetP)}).then(()=>{render()});
 </script></body></html>
