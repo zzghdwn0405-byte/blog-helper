@@ -1,4 +1,4 @@
-const C='bloghelper-v2';
+const C='bloghelper-v3';
 const CORE=['./','index.html','draft.js','manifest.json','imgs/01.jpg','imgs/02.jpg','imgs/03.jpg','imgs/04.jpg','icons/icon-192.png','icons/icon-512.png','icons/icon-maskable-512.png','icons/apple-touch-icon.png'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(C).then(c=>c.addAll(CORE)).then(()=>self.skipWaiting()))});
 // 캐시 저장소는 이 주소(zzghdwn0405-byte.github.io) 전체가 함께 쓴다. 내 접두어(bloghelper-)만 지운다.
